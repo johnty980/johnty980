@@ -1,120 +1,29 @@
-<h1 align="center">Hi there 👋, this is Md Mostafizur Rahman John</h1>
+# Hi there 👋, this is Md Mostafizur Rahman John
 
-<h3 align="center">Cloud Engineering | Azure Administration | Networking & IT Infrastructure</h3>
+**Azure Cloud Infrastructure and Network Operations** · Sydney, Australia
 
-<p align="center">📍 Sydney, Australia</p>
+I’m Microsoft Azure Fundamentals certified and currently preparing for the Azure Administrator exam (AZ-104). My background is in telecommunications, where I monitored live networks, diagnosed optical transmission and fibre faults, commissioned Huawei equipment, and supported incident response and service restoration. I now build and document Azure projects that show how I deploy, secure, monitor and troubleshoot cloud infrastructure.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AZ--900-Certified-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
-</p>
+## Featured Azure projects
 
----
+| Project | What I built and verified |
+| --- | --- |
+| [Sydney and Victoria Azure Infrastructure Lab](https://github.com/johnty980/azure-sydney-victoria-branch-lab) | Built four private Ubuntu VMs across two peered VNets and verified 16 expected HTTPS connectivity outcomes. Tested scoped Azure RBAC, private Blob access, point-to-site VPN connectivity and file recovery with an Azure Backup checksum check. |
+| [Azure Container Apps Deployment and Rollback Lab](https://github.com/johnty980/azure-container-apps-lab) | Previewed an NGINX revision, switched traffic and rolled back using revision traffic weights. Verified a request in the application logs and observed scale-to-zero and restart. |
+| [Family Trip Budget App](https://github.com/johnty980/azure-family-trip-budget) | Built and deployed a budgeting app using Azure Static Web Apps, Azure Functions and Cosmos DB. Passed six local tests covering access control, input validation and conflicting updates. |
 
-## 👨‍💻 About Me
+## Technical skills
 
-I am a technology professional with a background in telecommunications, networking and IT infrastructure.
+- **Azure infrastructure and operations:** Virtual Machines, VNets, NSGs, Bastion, Azure Monitor, Service Health, Azure Backup, Azure Policy, Blob Storage and Azure Files.
+- **Identity and networking:** Microsoft Entra ID, Azure RBAC, managed identities, private endpoints, Private DNS, point-to-site VPN, TCP/IP, DNS and BGP.
+- **Systems and troubleshooting:** Ubuntu Linux, Windows, PowerShell, Huawei U2000 and T2000, optical transmission and fibre fault diagnosis.
+- **Web development:** HTML, CSS, JavaScript, WordPress and GitHub. Familiar with React.
 
-I am passionate about cloud computing and currently developing my practical skills in Microsoft Azure, cloud administration, infrastructure deployment, networking and security.
-
-I enjoy building hands-on cloud projects, troubleshooting technical issues and documenting my work. I use this GitHub profile to share my projects, technical knowledge and learning journey.
-
-My career goal is to work in cloud engineering and infrastructure administration.
-
----
-
-## 🛠️ Technical Skills
-
-### Cloud & Infrastructure
-
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-![Virtual Machines](https://img.shields.io/badge/Virtual_Machines-0078D4?style=flat-square)
-![Azure Networking](https://img.shields.io/badge/Azure_Networking-0078D4?style=flat-square)
-![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square)
-
-- Azure Virtual Machines and Virtual Networks
-- VNet Peering, NSG and DNS
-- Azure Bastion and Load Balancing
-- Microsoft Entra ID and RBAC
-- Azure Monitor, Backup and Recovery
-- Azure Container Apps
-- Azure Static Web Apps and Cosmos DB
-
-### Networking
-
-- TCP/IP, Routing and Switching
-- BGP and Network Troubleshooting
-- Optical Fibre and Transmission Networks
-
-### Tools & Technologies
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
----
-
-## 🎓 Professional Certifications
+## Certifications and education
 
 - Microsoft Certified: Azure Fundamentals (AZ-900)
-- CompTIA Network+
-- CompTIA Security+
+- CompTIA Network+ and Security+
+- CCNP Routing & Switching, earned December 2019
+- Bachelor’s degree in Electrical and Electronics Engineering, CUET
 
----
-
-## ☁️ Featured Cloud Projects
-
-### 1. Sydney and Victoria Azure Infrastructure Lab
-
-I designed and deployed a multi-region Azure infrastructure to simulate two office branches with separate technical and management networks.
-
-**Technologies:** Azure VMs, VNet Peering, NSG, Bastion, Entra ID, RBAC, Azure Monitor and Backup.
-
-### 2. Azure Family Trip Budget App
-
-I built a cloud-based application for managing family holiday budgets, with user authentication and cloud database integration.
-
-**Technologies:** Azure Static Web Apps, Azure Functions, Cosmos DB, JavaScript and Authentication.
-
-### 3. Azure Container Apps Deployment and Rollback Lab
-
-I deployed containerised applications and tested revision management, traffic splitting and application rollback.
-
-**Technologies:** Azure Container Apps, NGINX, Container Revisions and Traffic Management.
-
----
-
-## 📚 Currently Learning
-
-- Microsoft Azure Administrator (AZ-104)
-- Infrastructure as Code with Terraform
-- Cloud Automation
-- AWS Cloud Fundamentals
-- DevOps and CI/CD
-
----
-
-## 🎯 Career Interests
-
-- Cloud Engineering
-- Azure Administration
-- Cloud Infrastructure
-- Data Centre Operations
-- Network Engineering
-
----
-
-## 🤝 Connect With Me
-
-📍 Sydney, NSW, Australia
-
-🌐 [My GitHub Portfolio](https://github.com/johnty980)
-
----
-
-*Continuously learning, building and improving through hands-on experience.*
+I’m interested in junior cloud engineering, Azure administration and infrastructure operations roles in Sydney.
